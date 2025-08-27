@@ -1,0 +1,45 @@
+/*1.RESET CSS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*2.ESTILOS GERAIS PARA A PÁGINA*/
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #e4ffeb;
+    color: #333;
+    display: flex;/*FUNCIONA PARA POSICIONAR UM ELEMENTO NO CENTRO DA TELA(ORGANIZAR EM LINHA OU COLUNA)*/
+    justify-content: center;/*JUSTIFICAR O QUE ESTÁ DENTRO DA TAG "BODY" PARA CENTRALIZAR*/
+    align-items: center;/*ALINHAR OS ITENS DO FLEX BOX NO CENTRO*/
+    min-height: 100vh;/*A ALTURA MINIMA VIEW HEIGHT DE 100*/
+    margin: 0;
+
+}
+.recipe-card{
+    width: 350px;
+    background-color: #ffffff;
+     border-radius: 15px;
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);/*SOMBREAMENTO*/
+     overflow: hidden;
+}
+.recipe-image{
+    width: 100%;
+    display: block;
+}
+    .recipe-content{
+        padding: 25px;
+
+    }
+    .recipe-title {
+    font-size: 1.5rem; /* 24px */
+    color: #4a4a4a;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.recipe-description {
+    font-size: 1rem; /* 16px */
+    line-height: 1.5; /* Espaçamento entre as linhas do parágrafo */
+    color: #666;
+    margin-bottom: 0; /* Remove a margem de baixo do último elemento */
+}
